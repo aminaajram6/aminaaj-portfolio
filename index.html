@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amina Ajram | Portfolio</title>
+  <meta name="description" content="Amina Ajram portfolio" />
+  <link id="bootstrapCss" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark nav-glass fixed-top border-bottom border-white border-opacity-10">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <span class="brand-mark d-inline-flex align-items-center justify-content-center">
+          <i class="bi bi-stars"></i>
+        </span>
+        <span class="fw-semibold">Amina<span class="text-accent">.</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto me-3 mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#home" data-i18n="nav.home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav.about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#story" data-i18n="nav.story">Story</a></li>
+          <li class="nav-item"><a class="nav-link" href="#highlights" data-i18n="nav.highlights">Highlights</a></li>
+          <li class="nav-item"><a class="nav-link" href="#playground" data-i18n="nav.playground">Playground</a></li>
+          <li class="nav-item"><a class="nav-link" href="#quotes" data-i18n="nav.quotes">Quotes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2">
+          <button id="langBtn" class="btn btn-sm btn-outline-light btn-soft" type="button">
+            <span class="d-inline-flex align-items-center gap-2">
+              <i class="bi bi-translate"></i>
+              <span id="langBtnText">AR</span>
+            </span>
+          </button>
+
+          <button id="themeBtn" class="btn btn-sm btn-outline-light btn-soft" type="button">
+            <span class="d-inline-flex align-items-center gap-2">
+              <i id="themeIcon" class="bi bi-moon-stars"></i>
+              <span class="d-none d-md-inline" data-i18n="nav.theme">Theme</span>
+            </span>
+          </button>
+
+          <a class="btn btn-sm btn-accent d-none d-lg-inline-flex" href="#contact" data-i18n="nav.connect">Connect</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header id="home" class="hero-section position-relative overflow-hidden">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="hero-glow hero-glow-3"></div>
+      <div class="noise-layer"></div>
+    </div>
+
+    <div class="container position-relative">
+      <div class="row align-items-center g-4 min-vh-100 hero-fill">
+        <div class="col-lg-7">
+          <div class="eyebrow text-uppercase letter-wide mb-3 reveal" data-reveal>
+            <i class="bi bi-gem me-2"></i>
+            <span data-i18n="hero.eyebrow">Master student · Lebanon · Mother of 9</span>
+          </div>
+
+          <h1 class="display-3 fw-bold lh-sm mb-3 reveal" data-reveal>
+            <span data-i18n="hero.title1">Amina Ajram</span><br />
+            <span class="gradient-text" data-i18n="hero.title2">soft power, loud soul</span>
+          </h1>
+
+          <p class="lead text-muted mb-4 reveal hero-copy" data-reveal>
+            <span data-i18n="hero.subtitle">
+              A long-scroll personal space shaped around ambition, care, curiosity, and beauty. Built with motion, glow, glass, and character.
+            </span>
+          </p>
+
+          <div class="d-flex flex-wrap gap-2 reveal" data-reveal>
+            <a class="btn btn-accent btn-lg" href="#about">
+              <span data-i18n="hero.cta1">Start Scrolling</span>
+              <i class="bi bi-arrow-right-short icon-dir ms-1"></i>
+            </a>
+            <a class="btn btn-outline-secondary btn-lg btn-ghost" href="#playground">
+              <span data-i18n="hero.cta2">Open Playground</span>
+            </a>
+          </div>
+
+          <div class="row g-3 mt-4">
+            <div class="col-6 col-md-4 reveal" data-reveal>
+              <div class="stat-card">
+                <div class="stat-value">9</div>
+                <div class="stat-label" data-i18n="hero.stat1">Children</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 reveal" data-reveal>
+              <div class="stat-card">
+                <div class="stat-value">1</div>
+                <div class="stat-label" data-i18n="hero.stat2">Master Journey</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 reveal" data-reveal>
+              <div class="stat-card">
+                <div class="stat-value">∞</div>
+                <div class="stat-label" data-i18n="hero.stat3">Grace Under Pressure</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="hero-card reveal floating-card" data-reveal>
+            <div class="hero-card-top">
+              <div class="d-flex align-items-center gap-2">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="small text-muted" data-i18n="hero.panelTitle">Presence Panel</div>
+            </div>
+
+            <div class="hero-card-body">
+              <div class="mini-kpi">
+                <div class="mini-kpi-icon"><i class="bi bi-mortarboard"></i></div>
+                <div>
+                  <div class="mini-kpi-title" data-i18n="hero.kpi1.title">Academic Drive</div>
+                  <div class="mini-kpi-sub text-muted" data-i18n="hero.kpi1.sub">Master student at the Lebanese University</div>
+                </div>
+              </div>
+
+              <div class="mini-kpi">
+                <div class="mini-kpi-icon"><i class="bi bi-heart"></i></div>
+                <div>
+                  <div class="mini-kpi-title" data-i18n="hero.kpi2.title">Family Strength</div>
+                  <div class="mini-kpi-sub text-muted" data-i18n="hero.kpi2.sub">A mother of 9 with extraordinary energy</div>
+                </div>
+              </div>
+
+              <div class="mini-kpi">
+                <div class="mini-kpi-icon"><i class="bi bi-geo-alt"></i></div>
+                <div>
+                  <div class="mini-kpi-title" data-i18n="hero.kpi3.title">Rooted in Lebanon</div>
+                  <div class="mini-kpi-sub text-muted" data-i18n="hero.kpi3.sub">Grounded, warm, and full of vision</div>
+                </div>
+              </div>
+
+              <div class="mt-4 p-3 rounded-4 panel-soft">
+                <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap">
+                  <div>
+                    <div class="fw-semibold" data-i18n="hero.badgeTitle">This site is meant to feel alive</div>
+                    <div class="text-muted small" data-i18n="hero.badgeSub">Scroll for glow, play, mood, and motion.</div>
+                  </div>
+                  <a class="btn btn-sm btn-accent" href="#playground" data-i18n="hero.badgeCta">Explore</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="orbit-wrap reveal" data-reveal>
+            <div class="orbit orbit-1"></div>
+            <div class="orbit orbit-2"></div>
+            <div class="orbit-center">A</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a class="scroll-indicator" href="#about">
+      <span class="mouse"></span>
+      <span class="small text-muted" data-i18n="hero.scroll">Scroll</span>
+    </a>
+  </header>
+
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <div class="section-head reveal" data-reveal>
+            <div class="section-kicker" data-i18n="about.kicker">About</div>
+            <h2 class="h1 fw-bold mb-3" data-i18n="about.title">A beautiful contradiction</h2>
+            <p class="text-muted mb-4" data-i18n="about.body">
+              Scholar and caregiver. Quiet and powerful. Tender and unbreakable. Amina’s story carries discipline, patience, intelligence, and a deeply human kind of leadership.
+            </p>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-md-6 reveal" data-reveal>
+              <div class="feature-card h-100">
+                <div class="feature-icon"><i class="bi bi-book"></i></div>
+                <div class="fw-semibold mb-1" data-i18n="about.f1.title">Lifelong learner</div>
+                <div class="text-muted small" data-i18n="about.f1.body">Always growing, always absorbing, always moving forward.</div>
+              </div>
+            </div>
+            <div class="col-md-6 reveal" data-reveal>
+              <div class="feature-card h-100">
+                <div class="feature-icon"><i class="bi bi-stars"></i></div>
+                <div class="fw-semibold mb-1" data-i18n="about.f2.title">Magnetic presence</div>
+                <div class="text-muted small" data-i18n="about.f2.body">Warmth, depth, and resilience wrapped in elegance.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 reveal" data-reveal>
+            <div class="pill-row">
+              <span class="pill"><i class="bi bi-check2-circle"></i><span data-i18n="about.p1">Curious mind</span></span>
+              <span class="pill"><i class="bi bi-check2-circle"></i><span data-i18n="about.p2">Strong heart</span></span>
+              <span class="pill"><i class="bi bi-check2-circle"></i><span data-i18n="about.p3">Elegant chaos</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="about-media reveal tilt-wrap" data-reveal>
+            <div class="about-photo tilt-card" data-tilt="10">
+              <div class="portrait-shell">
+                <div class="portrait-backdrop"></div>
+                <div class="portrait-content">
+                  <div class="portrait-initial">A</div>
+                  <div class="portrait-lines">
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="about-badge tilt-pop">
+              <div class="about-badge-icon"><i class="bi bi-lightning"></i></div>
+              <div>
+                <div class="fw-semibold" data-i18n="about.badge.title">Soft glow. Sharp will.</div>
+                <div class="small text-muted" data-i18n="about.badge.sub">A page with personality, not just sections.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-5">
+        <div class="col-lg-6 reveal" data-reveal>
+          <div class="panel p-4 p-md-5 h-100">
+            <div class="panel-icon"><i class="bi bi-eye"></i></div>
+            <h3 class="h4 fw-bold" data-i18n="vm.visionTitle">Vision</h3>
+            <p class="text-muted mb-0" data-i18n="vm.visionBody">
+              To keep becoming more expansive without losing softness, to learn deeply, and to leave a warm mark wherever she stands.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal" data-reveal>
+          <div class="panel p-4 p-md-5 h-100">
+            <div class="panel-icon"><i class="bi bi-compass"></i></div>
+            <h3 class="h4 fw-bold" data-i18n="vm.missionTitle">Energy</h3>
+            <p class="text-muted mb-0" data-i18n="vm.missionBody">
+              To combine education, motherhood, faith in growth, and beauty into one unmistakable presence.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="section-pad section-alt">
+    <div class="container">
+      <div class="section-head text-center reveal" data-reveal>
+        <div class="section-kicker" data-i18n="story.kicker">Storyline</div>
+        <h2 class="h1 fw-bold mb-3" data-i18n="story.title">A scroll through presence</h2>
+        <p class="text-muted mx-auto" style="max-width: 60ch" data-i18n="story.subtitle">
+          Not a resume. Not a template. A cinematic timeline with atmosphere.
+        </p>
+      </div>
+
+      <div class="timeline mt-5">
+        <div class="timeline-item reveal" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">01</div>
+            <h3 data-i18n="story.s1.title">Rooted</h3>
+            <p class="text-muted mb-0" data-i18n="story.s1.body">Life began with devotion, family, and a strong sense of values that never left.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">02</div>
+            <h3 data-i18n="story.s2.title">Growing</h3>
+            <p class="text-muted mb-0" data-i18n="story.s2.body">Curiosity kept widening the horizon, shaping a voice that thinks deeply and moves intentionally.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">03</div>
+            <h3 data-i18n="story.s3.title">Balancing worlds</h3>
+            <p class="text-muted mb-0" data-i18n="story.s3.body">Motherhood and ambition met, not as opposites, but as a powerful form of harmony.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">04</div>
+            <h3 data-i18n="story.s4.title">Master path</h3>
+            <p class="text-muted mb-0" data-i18n="story.s4.body">Lebanese University became another chapter in a longer journey of depth, discipline, and becoming.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">05</div>
+            <h3 data-i18n="story.s5.title">Still unfolding</h3>
+            <p class="text-muted mb-0" data-i18n="story.s5.body">The story is not complete. That is what makes it beautiful.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="highlights" class="section-pad">
+    <div class="container">
+      <div class="d-flex align-items-end justify-content-between gap-3 flex-wrap reveal" data-reveal>
+        <div>
+          <div class="section-kicker" data-i18n="highlights.kicker">Highlights</div>
+          <h2 class="h1 fw-bold mb-2" data-i18n="highlights.title">Things that make this page pulse</h2>
+          <p class="text-muted mb-0" data-i18n="highlights.subtitle">A curated set of playful, elegant, eye-catching blocks.</p>
+        </div>
+      </div>
+
+      <div class="row g-3 mt-4">
+        <div class="col-md-6 col-lg-4 reveal" data-reveal>
+          <div class="service-card h-100">
+            <div class="service-icon"><i class="bi bi-magic"></i></div>
+            <h3 class="h5 fw-bold" data-i18n="highlights.h1.title">Blur and glow</h3>
+            <p class="text-muted mb-0" data-i18n="highlights.h1.body">Soft neon clouds and glass layers build a moody premium atmosphere.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal" data-reveal>
+          <div class="service-card h-100">
+            <div class="service-icon"><i class="bi bi-controller"></i></div>
+            <h3 class="h5 fw-bold" data-i18n="highlights.h2.title">Mini interactions</h3>
+            <p class="text-muted mb-0" data-i18n="highlights.h2.body">Tiny playful details make the page feel less static and more alive.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal" data-reveal>
+          <div class="service-card h-100">
+            <div class="service-icon"><i class="bi bi-chat-quote"></i></div>
+            <h3 class="h5 fw-bold" data-i18n="highlights.h3.title">Words with mood</h3>
+            <p class="text-muted mb-0" data-i18n="highlights.h3.body">Lines and phrases chosen to feel cinematic instead of generic.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-3 mt-1">
+        <div class="col-lg-8 reveal" data-reveal>
+          <div class="mood-board">
+            <div class="mood-card mood-a">glow</div>
+            <div class="mood-card mood-b">grace</div>
+            <div class="mood-card mood-c">depth</div>
+            <div class="mood-card mood-d">energy</div>
+            <div class="mood-card mood-e">light</div>
+          </div>
+        </div>
+        <div class="col-lg-4 reveal" data-reveal>
+          <div class="quote-card h-100">
+            <div class="quote-stars text-warning">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="mb-4 large-quote" data-i18n="highlights.sideQuote">
+              “Some people are not loud, but their presence changes the whole room.”
+            </p>
+            <div class="d-flex align-items-center gap-3">
+              <div class="avatar"><i class="bi bi-stars"></i></div>
+              <div>
+                <div class="fw-semibold">Amina Ajram</div>
+                <div class="text-muted small" data-i18n="highlights.sideTag">Presence, patience, possibility</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="playground" class="section-pad section-alt">
+    <div class="container">
+      <div class="section-head text-center reveal" data-reveal>
+        <div class="section-kicker" data-i18n="play.kicker">Playground</div>
+        <h2 class="h1 fw-bold mb-3" data-i18n="play.title">A tiny playful corner</h2>
+        <p class="text-muted mx-auto" style="max-width: 60ch" data-i18n="play.subtitle">
+          Mood switchers, tiny game energy, and little interactions for delight.
+        </p>
+      </div>
+
+      <div class="row g-4 mt-4">
+        <div class="col-lg-5 reveal" data-reveal>
+          <div class="panel p-4 h-100">
+            <div class="panel-icon"><i class="bi bi-controller"></i></div>
+            <h3 class="h4 fw-bold mb-3" data-i18n="play.gameTitle">Catch the light</h3>
+            <p class="text-muted" data-i18n="play.gameBody">Tap the glowing orb as many times as you can. It keeps escaping.</p>
+
+            <div class="game-shell">
+              <div class="game-topbar">
+                <span data-i18n="play.score">Score</span>
+                <strong id="scoreValue">0</strong>
+              </div>
+              <div class="game-area" id="gameArea">
+                <button id="orb" class="orb" aria-label="orb"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7 reveal" data-reveal>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="panel p-4 h-100">
+                <div class="panel-icon"><i class="bi bi-palette"></i></div>
+                <h3 class="h5 fw-bold mb-3" data-i18n="play.paletteTitle">Mood palette</h3>
+                <div class="palette-row">
+                  <button class="palette-dot active" data-palette="default"></button>
+                  <button class="palette-dot palette-rose" data-palette="rose"></button>
+                  <button class="palette-dot palette-night" data-palette="night"></button>
+                  <button class="palette-dot palette-ocean" data-palette="ocean"></button>
+                </div>
+                <p class="small text-muted mt-3 mb-0" data-i18n="play.paletteBody">Switch the accent atmosphere without breaking the design.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="panel p-4 h-100">
+                <div class="panel-icon"><i class="bi bi-shuffle"></i></div>
+                <h3 class="h5 fw-bold mb-3" data-i18n="play.wordTitle">Word spark</h3>
+                <div class="spark-box" id="sparkBox">grace</div>
+                <button id="sparkBtn" class="btn btn-accent btn-sm mt-3" data-i18n="play.wordBtn">Shuffle word</button>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="panel p-4 h-100">
+                <div class="panel-icon"><i class="bi bi-music-note-beamed"></i></div>
+                <h3 class="h5 fw-bold mb-3" data-i18n="play.vibeTitle">Vibe meter</h3>
+                <input id="vibeRange" type="range" class="form-range" min="0" max="100" value="62">
+                <div class="vibe-result mt-3" id="vibeResult" data-i18n="play.vibe62">steady glow</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quotes" class="section-pad">
+    <div class="container">
+      <div class="section-head text-center reveal" data-reveal>
+        <div class="section-kicker" data-i18n="quotes.kicker">Quotes</div>
+        <h2 class="h1 fw-bold mb-3" data-i18n="quotes.title">Lines for the scroll</h2>
+        <p class="text-muted mx-auto" style="max-width: 60ch" data-i18n="quotes.subtitle">
+          Fragments of feeling placed between the sections like light.
+        </p>
+      </div>
+
+      <div class="row g-3 mt-4">
+        <div class="col-md-6 col-lg-4 reveal" data-reveal>
+          <div class="quote-card h-100">
+            <p class="quote-text" data-i18n="quotes.q1">“Gentle does not mean weak.”</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal" data-reveal>
+          <div class="quote-card h-100">
+            <p class="quote-text" data-i18n="quotes.q2">“Some strength arrives quietly.”</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal" data-reveal>
+          <div class="quote-card h-100">
+            <p class="quote-text" data-i18n="quotes.q3">“Beauty becomes louder when it is honest.”</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal" data-reveal>
+          <div class="quote-card h-100">
+            <p class="quote-text" data-i18n="quotes.q4">“A full life can still carry elegance.”</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal" data-reveal>
+          <div class="quote-card h-100">
+            <p class="quote-text" data-i18n="quotes.q5">“Resilience can be radiant.”</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal" data-reveal>
+          <div class="quote-card h-100">
+            <p class="quote-text" data-i18n="quotes.q6">“Not every masterpiece is noisy.”</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section-pad section-alt">
+    <div class="container">
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-7 reveal" data-reveal>
+          <div class="form-card h-100">
+            <div class="section-kicker" data-i18n="contact.kicker">Contact</div>
+            <h2 class="h2 fw-bold mb-3" data-i18n="contact.title">Let the page end softly</h2>
+            <p class="text-muted mb-4" data-i18n="contact.subtitle">
+              Reach out, say hello, or simply leave a kind message.
+            </p>
+
+            <form id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <input type="text" id="name" class="form-control form-control-lg" data-i18n-placeholder="contact.form.name" placeholder="Name" />
+                </div>
+                <div class="col-md-6">
+                  <input type="email" id="email" class="form-control form-control-lg" data-i18n-placeholder="contact.form.email" placeholder="Email" />
+                </div>
+                <div class="col-12">
+                  <textarea id="message" rows="6" class="form-control form-control-lg" data-i18n-placeholder="contact.form.message" placeholder="Message"></textarea>
+                </div>
+                <div class="col-12 d-flex align-items-center justify-content-between gap-3 flex-wrap">
+                  <button type="submit" class="btn btn-accent btn-lg" data-i18n="contact.form.send">Send Message</button>
+                  <div class="small text-muted" data-i18n="contact.form.privacy">Your message stays here on the page.</div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-lg-5 reveal" data-reveal>
+          <div class="row g-3 h-100">
+            <div class="col-12">
+              <div class="info-card h-100">
+                <div class="info-icon"><i class="bi bi-envelope"></i></div>
+                <div class="fw-semibold mb-1" data-i18n="contact.info.emailTitle">Email</div>
+                <div class="text-muted">aminaajram6@gmail.com</div>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="info-card h-100">
+                <div class="info-icon"><i class="bi bi-geo-alt"></i></div>
+                <div class="fw-semibold mb-1" data-i18n="contact.info.addressTitle">Location</div>
+                <div class="text-muted" data-i18n="contact.info.addressBody">Lebanon</div>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="info-card h-100 contact-final-card">
+                <div class="glow-chip"></div>
+                <div class="fw-semibold mb-2" data-i18n="contact.final.title">Last line</div>
+                <p class="text-muted mb-0" data-i18n="contact.final.body">
+                  Some websites inform. Some websites perform. This one tries to feel.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="footer-title">Amina Ajram</div>
+          <p class="text-muted mb-0" data-i18n="footer.blurb">
+            A long-scroll portfolio with glow, softness, motion, and personality.
+          </p>
+        </div>
+        <div class="col-lg-6 text-lg-end">
+          <div class="d-inline-flex gap-2 flex-wrap justify-content-lg-end">
+            <a href="#home" class="social"><i class="bi bi-house"></i></a>
+            <a href="#about" class="social"><i class="bi bi-person"></i></a>
+            <a href="#playground" class="social"><i class="bi bi-controller"></i></a>
+            <a href="#contact" class="social"><i class="bi bi-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-wrap" id="toastWrap">
+    <div class="custom-toast" id="customToast">Message sent.</div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
